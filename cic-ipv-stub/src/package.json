@@ -38,8 +38,5 @@
   "engines": {
     "node": "24.*"
   },
-  "overrides": {
-    "form-data": ">=4.0.4"
-  },
   "type": "module"
 }
